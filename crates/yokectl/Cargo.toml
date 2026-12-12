@@ -45,6 +45,6 @@ proptest = "1.6.0"
 insta = { version = "1.47.2", features = ["json", "redactions"] }
 predicates = "3.1.4"
 tempfile = "3.27.0"
-walkdir = "2.5.0"
+walkdir = "3.0.0"
 wiremock = "0.6.5"
 yoke-volume = { path = "../yoke-volume", features = ["test-utils"] }
